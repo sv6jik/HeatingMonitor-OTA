@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apkUrl": "https://github.com/sv6jik/HeatingMonitor-OTA/releases/download/v0.4/app-release.apk",
-  "changelog": "Δοκιμή πραγματικής ενημέρωσης OTA."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "apkUrl": "https://github.com/sv6jik/HeatingMonitor-OTA/releases/download/v0.5/app-release.apk",
+  "changelog": "Βελτιωμένος μηχανισμός ενημερώσεων. Αφαιρέθηκε η αυτόματη εγκατάσταση APK."
 }
