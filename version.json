@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "apkUrl": "https://github.com/sv6jik/HeatingMonitor-OTA/releases/download/v0.8/app-release.apk",
-  "changelog": "Άμεση λήψη και εγκατάσταση ενημερώσεων μέσα από την εφαρμογή."
+  "versionCode": 9,
+  "versionName": "0.9",
+  "apkUrl": "https://github.com/sv6jik/HeatingMonitor-OTA/releases/download/v0.9/app-release.apk",
+  "changelog": "Πρόβλεψη πάχνης στο παρμπρίζ και καθημερινές ειδοποιήσεις στις 20:00."
 }
